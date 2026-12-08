@@ -1,6 +1,6 @@
 {
-  "syncToken": "1796707025",
-  "createDate": "2026-12-08-05-17-05",
+  "syncToken": "1796753825",
+  "createDate": "2026-12-08-18-17-05",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -34237,6 +34237,12 @@
       "region": "ap-southeast-3",
       "service": "AMAZON",
       "network_border_group": "ap-southeast-3"
+    },
+    {
+      "ip_prefix": "16.27.196.0/23",
+      "region": "ap-southeast-4",
+      "service": "AMAZON",
+      "network_border_group": "ap-southeast-4"
     },
     {
       "ip_prefix": "16.50.144.0/25",
